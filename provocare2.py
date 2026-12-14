@@ -4,13 +4,49 @@ def provocare_2(nume):
     print("--- 2. DRUMUL SPRE TEMNITA GARDIANULUI (AL DOILEA SIGILIU) ---")
     print(f"{nume}, ai primul sigiliu si te apropii de temnita unde e pazit Al Doilea Sigiliu...")
     print("Cum intri in zona temnitei?\n 1. Cobori pe scarile de piatra cu o torta aprinsa... ")
-    print("2. Intri prin tunelul de ventilație de lângă zid")
-     
+    print("2. Intri prin tunelul de ventilație de lângă zid")     
     alegere_1 = input("> ").strip()
     ajuns_la_temnita = False
-    if alegere_1 == 1:
+    if alegere_1 == "1":
         print("\nScările te duc drept spre ușa temniței gardianului!")
         ajuns_la_temnita = True
+    elif alegere_1 == "2":
+        print("\nTe strecori prin tunelul îngust și ieși chiar în spatele temniței, fără să faci zgomot.")
+        ajuns_la_temnita = True
+    else:
+        print("\nOpțiune invalidă! Rămâi pe loc în întuneric.")
+
+    if ajuns_la_temnita:
+        print(f"\n{nume}, stai în fața ușii temniței. Ce faci în continuare?")
+        print("1. Încerci să descui ușa cu o cheie găsită pe perete")
+        print("2. Privești prin vizor pentru a vedea cine este înăuntru")
+
+        alegere_2 = input("> ").strip()
+        if alegere_2 == "1":
+            print("\nÎncuietoarea cedează cu un clic! Ai pătruns în temniță și ai trecut de provocare.")
+            return True
+        elif alegere_2 == "2":
+            print("\nÎl observi pe gardian adormit și intri cu grijă fără să-l trezești. Provocare reușită!")
+            return True
+        else:
+            print("\nAi făcut prea mult zgomot și ai fost nevoit să te retragi.")
+            return False
+
+    return False
+
+
+def main():
+    nume = input("Introdu numele jucătorului: ").strip() or "Aventurierule"
+
+    rezultat_1 = provocare_1(nume)
+    if rezultat_1:
+        rezultat_2 = provocare_2(nume)
+        if rezultat_2:
+            print(f"\nFelicitări, {nume}! Ai dus la bun sfârșit ambele provocări!")
+        else:
+            print(f"\nAventura s-a oprit în zona temniței, {nume}. Mai încearcă!")
+    else:
+        print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
 
 
        

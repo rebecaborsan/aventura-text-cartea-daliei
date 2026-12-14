@@ -28,10 +28,7 @@ def provocarea_cristalelor() -> bool:
     return False
 
 def drumul_spre_podul_oglinzilor(nume: str) -> bool:
-    """
-    Etapa 1: Drumul spre Podul Oglinzilor.
-    Returnează True dacă jucătorul ajunge la pod și rezolvă provocarea.
-    """
+   
     print("\n--- DRUMUL SPRE PODUL OGLINZILOR ---")
     print(f"{nume}, ești în apropierea podului unde se află Primul Sigiliu.")
     print("Cum alegi să ajungi la pod?")
