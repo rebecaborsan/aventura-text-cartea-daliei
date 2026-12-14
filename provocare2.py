@@ -32,7 +32,54 @@ def provocare_2(nume):
             print("\nAi făcut prea mult zgomot și ai fost nevoit să te retragi.")
             return False
 
-    return False
+    if not ajuns_la_temnita:
+        return False
+        
+    print("Gardianul te privește rece: 'Răspunde corect la cel puțin 3 din 4 întrebări!'\n")
+
+    scor = 0
+
+    r1 = input("1) Ce are orașe, dar niciun om; drumuri, dar nicio mașină; și apă, dar niciun pește? ").strip().lower()
+    if r1 == "harta":
+        print("Corect!\n")
+        scor += 1
+    else:
+        print("Greșit! Răspunsul corect era: harta.\n")
+
+
+    print("2) Care obiect devine mai mic de fiecare dată când îl folosești? (scrie doar litera: a / b / c / d)")
+    print("a) creionul, b) săpunul, c) buretele, d) radiera")
+    r2 = input("Răspunsul tău: ").strip().lower()
+    if r2 == "b":
+        print("Corect!\n")
+        scor += 1
+    else:
+        print("Greșit! Răspunsul corect era: b.\n")
+
+    r3 = input("3) Cu cât scoți mai mult din ea, cu atât devine mai mare. Ce este? ").strip().lower()
+    if r3 == "groapa":
+        print("Corect!\n")
+        scor += 1
+    else:
+        print("Greșit! Răspunsul corect era: groapa.\n")
+
+    print("4) Ce vine o dată pe minut, de două ori pe moment, dar niciodată într-o sută de ani? (scrie doar litera: a / b / c / d)")
+    print("a) litera a, b) litera m, c) litera o, d) litera t")
+    r4 = input("Răspunsul tău: ").strip().lower()
+    if r4 == "b":
+        print("Corect!\n")
+        scor += 1
+    else:
+        print("Greșit! Răspunsul corect era: b.\n")
+
+    print(f"Ai răspuns corect la {scor} din 4 întrebări.")
+
+    if scor >= 3:
+        print("Ai trecut proba!")
+        return True
+    else:
+        print("Nu ai trecut proba.")
+        return False
 
 
 def main():
@@ -48,5 +95,5 @@ def main():
     else:
         print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
 
-
-       
+if __name__ == "__main__":
+    provocare_2("Ayan")
