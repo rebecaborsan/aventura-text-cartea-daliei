@@ -14,8 +14,7 @@ print("-"*20)
 print("REGULAMENTUL JOCULUI:".center(20))
 print("-"*20)
 print() 
-print("Vei explora un loc misterios. La fiecare destinatie ai de facut o alegere.\n")
+print("Vei explora un loc misterios. La fiecare destinatie ai de facut o alegere.")
 print("Alegerea pe care o faci va afecta finalul jocului!")
 
-               
-
+   
