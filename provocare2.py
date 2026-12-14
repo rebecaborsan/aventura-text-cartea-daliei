@@ -1,52 +1,63 @@
-   
-def provocare_2(nume):
+def provocare3(nume):
+    print("--- 3. DRUMUL SPRE SEIFUL CODULUI SECRET (AL TREILEA SIGILIU) ---")
+    print(f"{nume}, ești în aripa veche a cetății, aproape de camera unde se află seiful.")
+    print("Cum alegi să avansezi spre camera seifului?")
+    print("1. Mergi pe coridorul principal, dar te ascunzi în nișe când trec patrulele")
+    print("2. Cobori pe scara de serviciu spre subsolul arhivelor")
+    alegere1 = input("> ").strip()
 
-    print("--- 2. DRUMUL SPRE TEMNITA GARDIANULUI (AL DOILEA SIGILIU) ---")
-    print(f"{nume}, ai primul sigiliu si te apropii de temnita unde e pazit Al Doilea Sigiliu...")
-    print("Cum intri in zona temnitei?\n 1. Cobori pe scarile de piatra cu o torta aprinsa... ")
-    print("2. Intri prin tunelul de ventilație de lângă zid")     
-    alegere_1 = input("> ").strip()
-    ajuns_la_temnita = False
-    if alegere_1 == "1":
-        print("\nScările te duc drept spre ușa temniței gardianului!")
-        ajuns_la_temnita = True
-    elif alegere_1 == "2":
-        print("\nTe strecori prin tunelul îngust și ieși chiar în spatele temniței, fără să faci zgomot.")
-        ajuns_la_temnita = True
-    else:
-        print("\nOpțiune invalidă! Rămâi pe loc în întuneric.")
+    if alegere1 == "1":
+        print("Treci discret de patrule și ajungi direct în fața camerei cu seiful!")
+    elif alegere1 == "2":
+        print("În subsolul arhivelor vezi două treceri:")
+        print("1. Ușa de fier din spatele rafturilor, care duce spre scara interioară")
+        print("2. Coridorul lung din stânga, luminat slab de felinare")
+        alegere2 = input("> ").strip()
 
-    if ajuns_la_temnita:
-        print(f"\n{nume}, stai în fața ușii temniței. Ce faci în continuare?")
-        print("1. Încerci să descui ușa cu o cheie găsită pe perete")
-        print("2. Privești prin vizor pentru a vedea cine este înăuntru")
+        if alegere2 == "1":
+            print("Ai ajuns pe scara interioară, chiar lângă camera seifului, dar ușa are două variante:")
+            print("1. Verifici mai întâi dacă e încuiată și folosești cheia găsită în arhive")
+            print("2. Împingi brusc ușa grea, fără să te uiți ce e în spate")
+            alegere3 = input("> ").strip()
 
-        alegere_2 = input("> ").strip()
-        if alegere_2 == "1":
-            print("\nÎncuietoarea cedează cu un clic! Ai pătruns în temniță și ai trecut de provocare.")
-            return True
-        elif alegere_2 == "2":
-            print("\nÎl observi pe gardian adormit și intri cu grijă fără să-l trezești. Provocare reușită!")
-            return True
+            if alegere3 == "1":
+                print("Ușa se deschide silențios și intri în camera seifului!")
+            else:
+                print("Ușa scârțâie puternic și atrage paznicii! Ești capturat și reiei provocarea de la început.")
+                return False
         else:
-            print("\nAi făcut prea mult zgomot și ai fost nevoit să te retragi.")
+            print("Coridorul te duce înapoi spre curtea exterioară, departe de seif. Reiei etapa!")
             return False
-
-    return False
-
-
-def main():
-    nume = input("Introdu numele jucătorului: ").strip() or "Aventurierule"
-
-    rezultat_1 = provocare_1(nume)
-    if rezultat_1:
-        rezultat_2 = provocare_2(nume)
-        if rezultat_2:
-            print(f"\nFelicitări, {nume}! Ai dus la bun sfârșit ambele provocări!")
-        else:
-            print(f"\nAventura s-a oprit în zona temniței, {nume}. Mai încearcă!")
     else:
-        print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
+        print("Ai rămas pe loc prea mult și ai fost reperat. Reiei provocarea de la început!")
+        return False
 
+    # --- PASUL 3 & 4: PROVOCAREA SEIFULUI CODULUI SECRET ---
+    cod_secret = 63
+    incercari = 4
 
-       
+    print("\nEști la seif! Pe lacăt scrie:")
+    print("Indiciu: Prima cifră este DUBLUL celei de-a doua, a doua cifră este un număr IMPAR mai mare decât 2, iar suma celor doua numere este 9.")
+    print("Ai 4 încercări să ghicești numărul din 2 cifre!")
+
+    while incercari > 0:
+        raspuns = input(f"Încercări rămase ({incercari}) -> Codul: ").strip()
+
+        if not raspuns.isdigit():
+            print("-> Introdu doar cifre (ex: 21)!")
+            continue
+
+        numar = int(raspuns)
+
+        if numar == cod_secret:
+            print("Clic! Seiful se deschide și iei AL TREILEA SIGILIU!")
+            return True
+        elif numar < cod_secret:
+            print("-> Prea mic! Încearcă un număr MAI MARE.")
+        else:
+            print("-> Prea mare! Încearcă un număr MAI MIC.")
+
+        incercari -= 1
+
+    print("Ai epuizat încercările! Codul era 63. Capcana te-a prins și reiei etapa!")
+    return False
