@@ -61,3 +61,5 @@ def provocare3(nume):
 
     print("Ai epuizat încercările! Codul era 63. Capcana te-a prins și reiei etapa!")
     return False
+# if __name__ == "__main__":
+#     provocare3("Robert")
