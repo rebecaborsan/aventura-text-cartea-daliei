@@ -1,4 +1,3 @@
-   
 def provocare_2(nume):
 
     print("--- 2. DRUMUL SPRE TEMNITA GARDIANULUI (AL DOILEA SIGILIU) ---")
@@ -80,6 +79,7 @@ def provocare_2(nume):
     else:
         print("Nu ai trecut proba.")
         return False
+    return False 
 
 
 def main():
@@ -97,3 +97,5 @@ def main():
 
 if __name__ == "__main__":
     provocare_2("Ayan")
+
+
