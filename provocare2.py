@@ -77,18 +77,18 @@ def provocare_2(nume):
         return False 
 
 
-def main():
-    nume = input("Introdu numele jucătorului: ").strip() or "Aventurierule"
+# def main():
+#     nume = input("Introdu numele jucătorului: ").strip() or "Aventurierule"
 
-    rezultat_1 = provocare_1(nume)
-    if rezultat_1:
-        rezultat_2 = provocare_2(nume)
-        if rezultat_2:
-            print(f"\nFelicitări, {nume}! Ai dus la bun sfârșit ambele provocări!")
-        else:
-            print(f"\nAventura s-a oprit în zona temniței, {nume}. Mai încearcă!")
-    else:
-        print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
+#     rezultat_1 = provocare_1(nume)
+#     if rezultat_1:
+#         rezultat_2 = provocare_2(nume)
+#         if rezultat_2:
+#             print(f"\nFelicitări, {nume}! Ai dus la bun sfârșit ambele provocări!")
+#         else:
+#             print(f"\nAventura s-a oprit în zona temniței, {nume}. Mai încearcă!")
+#     else:
+#         print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
 
 #if __name__ == "__main__":
     #provocare_2("Ayan")
