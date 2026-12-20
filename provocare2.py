@@ -14,6 +14,7 @@ def provocare_2(nume):
         ajuns_la_temnita = True
     else:
         print("\nOpțiune invalidă! Rămâi pe loc în întuneric.")
+        return False
 
     if ajuns_la_temnita:
         print(f"\n{nume}, stai în fața ușii temniței. Ce faci în continuare?")
@@ -23,16 +24,11 @@ def provocare_2(nume):
         alegere_2 = input("> ").strip()
         if alegere_2 == "1":
             print("\nÎncuietoarea cedează cu un clic! Ai pătruns în temniță și ai trecut de provocare.")
-            return True
         elif alegere_2 == "2":
             print("\nÎl observi pe gardian adormit și intri cu grijă fără să-l trezești. Provocare reușită!")
-            return True
         else:
             print("\nAi făcut prea mult zgomot și ai fost nevoit să te retragi.")
             return False
-
-    if not ajuns_la_temnita:
-        return False
         
     print("Gardianul te privește rece: 'Răspunde corect la cel puțin 3 din 4 întrebări!'\n")
 
@@ -78,8 +74,7 @@ def provocare_2(nume):
         return True
     else:
         print("Nu ai trecut proba.")
-        return False
-    return False 
+        return False 
 
 
 def main():
@@ -95,7 +90,5 @@ def main():
     else:
         print(f"\nNu ai reușit să treci de prima provocare, {nume}. Mai încearcă!")
 
-if __name__ == "__main__":
-    provocare_2("Ayan")
-
-
+#if __name__ == "__main__":
+    #provocare_2("Ayan")
