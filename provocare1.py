@@ -97,13 +97,8 @@ def provocarea_oglinzilor() -> bool:
 
 
 def drumul_spre_podul_oglinzilor(nume: str) -> bool:
-<<<<<<< HEAD
     """Etapa 1: Drumul spre Podul Oglinzilor."""
     afiseaza_titlu("DRUMUL SPRE PODUL OGLINZILOR")
-=======
-   
-    print("\n--- DRUMUL SPRE PODUL OGLINZILOR ---")
->>>>>>> 4910de4caf21b520efac5e719a5a13f1873dd922
     print(f"{nume}, ești în apropierea podului unde se află Primul Sigiliu.")
     print("Cum alegi să ajungi la pod?")
     print("1. Urmezi poteca pietruită de pe marginea dealului")
