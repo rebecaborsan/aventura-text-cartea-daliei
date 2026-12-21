@@ -57,7 +57,7 @@ def ruleaza_jocul(citeste, afiseaza, intra_in_loc):
     provocari = (
         (provocare1, "drumul_spre_podul_oglinzilor"),
         (provocare2, "provocare_2"),
-        (Provocare3, "Provocare3"),
+        (Provocare3, "provocare3"),
     )
     for loc, (modul, nume) in enumerate(provocari, start=1):
         functii = functii_pentru_fereastra(modul, citeste, afiseaza)
